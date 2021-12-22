@@ -1,17 +1,10 @@
-## 제목
-여기는 본문
+## Part 1
+어떤것을 배웠나?
 
-* 리스트 1
-* 리스트 2
+* 개발환경 셋팅하는법
+* git 과 eclipse를 연동하여 git에 내코드를 commit 하는법
 
->여기는 인용문 입니다.
+> 1. 원래 프로젝트에서 마우스 우클릭 -> team -> share project  -> use or 클릭 -> create Repository ( 체크박스 체크됨) -> finish        ( 이클립스 저장소 생성)
+> 2. 프로젝트에서 -> team -> add to index -> team -> commit   ( 이클립스 저장소에 저장)
+> 3. team -> push branch master         ( 이클립스 저장소 -> 깃허브로 push)
 
-```
-public class HelloWorld {
-	public static void main(String[] args) {
-		System.out.println("hello 열심히하자");
-		System.out.println("띄워쓰기는 자동으로 되는가 ");
-	}
-
-}
-```
